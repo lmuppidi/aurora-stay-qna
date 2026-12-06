@@ -112,9 +112,9 @@ def answer_with_relevant_chunks():
     Example request:
     {
         "query": "What is the cancellation policy?",
-        "k": 3,
+        "k": 2,
         "model_name": "gpt-4o-mini",
-        "temperature": 0.0,
+        "temperature": 0.2,
         "top_p": 1.0,
         "max_tokens": 512
     }
@@ -130,7 +130,7 @@ def answer_with_relevant_chunks():
     query = data["query"]
     k = data.get("k", 2)
     model_name = data.get("model_name", "gpt-4o-mini")
-    temperature = data.get("temperature", 0.0)
+    temperature = data.get("temperature", 0.2)
     top_p = data.get("top_p", 1.0)
     max_tokens = data.get("max_tokens", 512)
 
@@ -170,9 +170,9 @@ def answer():
     Example request:
     {
         "query": "What is the cancellation policy?",
-        "k": 3,
+        "k": 2,
         "model_name": "gpt-4o-mini",
-        "temperature": 0.0,
+        "temperature": 0.2,
         "top_p": 1.0,
         "max_tokens": 512
     }
@@ -187,7 +187,7 @@ def answer():
     query = data["query"]
     k = data.get("k", 2)
     model_name = data.get("model_name", "gpt-4o-mini")
-    temperature = data.get("temperature", 0.0)
+    temperature = data.get("temperature", 0.2)
     top_p = data.get("top_p", 1.0)
     max_tokens = data.get("max_tokens", 512)
 
