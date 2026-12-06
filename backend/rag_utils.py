@@ -16,7 +16,7 @@ def retrieve(query: str, k: int = 2,vectorstore=None) -> list[str]:
 def generate(query, retrieved_chunks,model) -> str:
 
     prompt = f"""
-    You are an AI assistant answering questions about medical insurance policies.
+    You are an AI assistant answering questions about AuroraStays Hotels policies.
 
     User Query:
     {query}
@@ -48,8 +48,8 @@ def rag(
     query: str,
     k: int = 2,
     model_name: str = "gpt-4o-mini",
-    temperature: float = 0.0,
-    top_p: float = 1.0,
+    temperature: float = 0.2,
+    top_p: float = 1,
     max_tokens: int = 512,
     vectorstore=None
 ):
